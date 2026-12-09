@@ -2563,3 +2563,16 @@ ul, ol{
   }
 }
 
+/* About Us: link to the Financial Conflict of Interest Policy (PDF), in the brand navy with a teal underline */
+#about .about-text a {
+  color: var(--directseq-blue);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--directseq-teal);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+#about .about-text a:hover,
+#about .about-text a:focus-visible {
+  color: var(--directseq-teal);
+}
